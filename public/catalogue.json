@@ -1,0 +1,625 @@
+{
+  "news": [
+    {
+      "id": "seed-1",
+      "kind": "Classic added",
+      "market": "DE",
+      "publishedAt": "2026-11-30T03:20:00Z",
+      "source": {
+        "scope": "Model production period, Mannheim origin and single-cylinder engine family.",
+        "title": "Mercedes-Benz Classic · Benz Motor-Velociped",
+        "url": "https://media.mercedes-benz.com/article/acfc7fa2-2592-4c88-b744-04393dbb0504"
+      },
+      "sourceDate": null,
+      "summary": "Motor-Velociped added to the DE catalogue.",
+      "title": "1900 Benz Velo",
+      "versionId": "archive/de/benz/velo-1900"
+    },
+    {
+      "id": "seed-2",
+      "kind": "Classic added",
+      "market": "DE",
+      "publishedAt": "2026-11-30T03:21:00Z",
+      "source": {
+        "scope": "Simplex introduction in 1902 and development by Daimler-Motoren-Gesellschaft.",
+        "title": "Mercedes-Benz Classic · Simplex history",
+        "url": "https://media.mercedes-benz.com/en/article/f45b5b14-9f38-4c8a-abda-c8b4abe75a1e"
+      },
+      "sourceDate": null,
+      "summary": "40 PS added to the DE catalogue.",
+      "title": "1902 Mercedes Simplex",
+      "versionId": "archive/de/mercedes/simplex-40ps-1902"
+    },
+    {
+      "id": "seed-3",
+      "kind": "Classic added",
+      "market": "US",
+      "publishedAt": "2026-11-30T03:22:00Z",
+      "source": {
+        "scope": "1909 U.S. touring configuration, engine, transmission and museum specimen.",
+        "title": "The Henry Ford · 1909 Touring Car",
+        "url": "https://www.thehenryford.org/collections/explore/artifact/140288"
+      },
+      "sourceDate": null,
+      "summary": "Touring Car added to the US catalogue.",
+      "title": "1909 Ford Model T",
+      "versionId": "archive/us/ford/model-t-touring-1909"
+    },
+    {
+      "id": "seed-4",
+      "kind": "Classic added",
+      "market": "FR",
+      "publishedAt": "2026-11-30T03:30:00Z",
+      "source": {
+        "scope": "French launch, traction layout and factory history.",
+        "title": "Citroën Heritage · Traction Avant",
+        "url": "https://www.media.stellantis.com/fr-fr/citroen/press/citroen-celebre-les-90-ans-de-la-traction-avant-modele-emblematique-aux-100-brevets"
+      },
+      "sourceDate": null,
+      "summary": "The French 7C Berline joins the archive with its 1,628 cc engine and three-speed gearbox.",
+      "title": "1935 Citroën Traction Avant",
+      "versionId": "archive/fr/citroen/traction-7c-1935"
+    },
+    {
+      "id": "seed-5",
+      "kind": "Classic added",
+      "market": "GB",
+      "publishedAt": "2026-11-30T03:24:00Z",
+      "source": {
+        "scope": "Launch, original body layout, 848 cc engine and production dates.",
+        "title": "BMW Group Classic · Morris Mini-Minor",
+        "url": "https://www.bmwgroup-classic.com/en/models/mini-classics/product-description-page.ad-788-1.morris-mini-minor.html"
+      },
+      "sourceDate": null,
+      "summary": "848 cc saloon added to the GB catalogue.",
+      "title": "1959 Morris Mini-Minor",
+      "versionId": "archive/gb/morris/mini-minor-1959"
+    },
+    {
+      "id": "seed-6",
+      "kind": "Classic added",
+      "market": "JP",
+      "publishedAt": "2026-11-30T03:25:00Z",
+      "source": {
+        "scope": "Japanese launch, KE10 two-door saloon and engine specification.",
+        "title": "Toyota 75 Years · First Corolla",
+        "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60003154/"
+      },
+      "sourceDate": null,
+      "summary": "KE10 1100 two-door added to the JP catalogue.",
+      "title": "1966 Toyota Corolla",
+      "versionId": "archive/jp/toyota/corolla-ke10-1966"
+    },
+    {
+      "id": "seed-7",
+      "kind": "Classic added",
+      "market": "JP",
+      "publishedAt": "2026-11-30T03:26:00Z",
+      "source": {
+        "scope": "First-generation Japanese roadster, launch year and engine.",
+        "title": "Mazda 100th anniversary · Eunos Roadster",
+        "url": "https://www2.mazda.com/en/100th/cars/detail_013_eunosrs.html"
+      },
+      "sourceDate": null,
+      "summary": "1.6 NA6CE manual added to the JP catalogue.",
+      "title": "1989 Mazda Eunos Roadster",
+      "versionId": "archive/jp/mazda/eunos-roadster-na-1989"
+    },
+    {
+      "id": "seed-8",
+      "kind": "Classic added",
+      "market": "GB",
+      "publishedAt": "2026-11-30T03:27:00Z",
+      "source": {
+        "scope": "GTI 16V production years, output, displacement and torque.",
+        "title": "Volkswagen archive · Golf III GTI technical profile",
+        "url": "https://www.volkswagen-newsroom.com/en/vehicle-data-golf-3-gti-profile-19506"
+      },
+      "sourceDate": null,
+      "summary": "GTI 2.0 16V ABF three-door added to the GB catalogue.",
+      "title": "1997 Volkswagen Golf",
+      "versionId": "archive/gb/volkswagen/golf-mk3-gti-abf-3dr-1997"
+    },
+    {
+      "id": "seed-9",
+      "kind": "Version added",
+      "market": "GB",
+      "publishedAt": "2026-11-30T03:28:00Z",
+      "source": {
+        "scope": "UK facelift Premium SE specification, added standard equipment and optional sunroof.",
+        "title": "Hyundai Motor UK · Facelift UK specification",
+        "url": "https://www.hyundai.news/uk/press-kit-archive/ioniq-2019/hyundai-motor-uk-announces-new-ioniq-pricing-and-specifications.html"
+      },
+      "sourceDate": null,
+      "summary": "Plug-in Hybrid Premium SE added to the GB catalogue.",
+      "title": "2022 Hyundai Ioniq",
+      "versionId": "archive/gb/hyundai/ioniq-phev-premium-se-2022"
+    },
+    {
+      "id": "seed-10",
+      "kind": "Version added",
+      "market": "GB",
+      "publishedAt": "2026-11-30T03:29:00Z",
+      "source": {
+        "scope": "UK Design grade, body and electric powertrain.",
+        "title": "Toyota UK · C-HR+ model line-up",
+        "url": "https://media.toyota.co.uk/pricing-announced-and-model-line-up-confirmed-for-the-all-new-toyota-c-hr-electric-suv/"
+      },
+      "sourceDate": null,
+      "summary": "Design · front-wheel drive added to the GB catalogue.",
+      "title": "2026 Toyota C-HR+",
+      "versionId": "archive/gb/toyota/c-hr-plus-design-2026"
+    },
+    {
+      "id": "seed-11",
+      "kind": "Announcement",
+      "market": "GB",
+      "publishedAt": "2026-11-30T03:30:00Z",
+      "source": {
+        "scope": "Announcement and expected 2027 production; UK order timing, body and battery.",
+        "title": "JLR · 7 October 2026 Type 01 unveiling",
+        "url": "https://media.jlr.com/news/2026/10/designed-engineered-and-manufactured-britain-jlr-unveils-new-jaguar-type-01"
+      },
+      "sourceDate": "2026-10-07",
+      "summary": "Jaguar unveiled a four-door electric GT. UK orders and production are expected in 2027.",
+      "title": "2027 Jaguar Type 01",
+      "versionId": "archive/gb/jaguar/type-01-2027"
+    }
+  ],
+  "revision": 1,
+  "schemaVersion": 1,
+  "versions": [
+    {
+      "announced": false,
+      "body": "Open two-seater",
+      "engine": "Horizontal 1-litre single-cylinder petrol engine",
+      "equipment": {},
+      "fuel": "PETROL",
+      "generation": "Motor-Velociped",
+      "id": "archive/de/benz/velo-1900",
+      "make": "Benz",
+      "market": "DE",
+      "model": "Velo",
+      "note": "The manufacturer archive documents production years. Exact years of sale and 1900 gearbox specification are unknown.",
+      "sources": [
+        {
+          "scope": "Model production period, Mannheim origin and single-cylinder engine family.",
+          "title": "Mercedes-Benz Classic · Benz Motor-Velociped",
+          "url": "https://media.mercedes-benz.com/article/acfc7fa2-2592-4c88-b744-04393dbb0504"
+        }
+      ],
+      "specifications": {
+        "Production period": "1894–1900"
+      },
+      "trim": "Motor-Velociped",
+      "verifiedOn": "2026-11-30",
+      "year": 1900,
+      "yearBasis": "Production-year reference"
+    },
+    {
+      "announced": false,
+      "body": "Open touring car",
+      "engine": "Four-cylinder petrol engine",
+      "equipment": {},
+      "fuel": "PETROL",
+      "generation": "Early Simplex",
+      "id": "archive/de/mercedes/simplex-40ps-1902",
+      "make": "Mercedes",
+      "market": "DE",
+      "model": "Simplex",
+      "note": "The archive dates the introduction to 1902. Exact German retail sale dates and gearbox details are unconfirmed.",
+      "photo": {
+        "asset": "photos/mercedes-simplex.webp",
+        "credit": "Stefan-Xp · resized · museum example",
+        "licence": "CC BY-SA 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "url": "https://commons.wikimedia.org/wiki/File:Mercedes_Simplex.jpg"
+      },
+      "sources": [
+        {
+          "scope": "Simplex introduction in 1902 and development by Daimler-Motoren-Gesellschaft.",
+          "title": "Mercedes-Benz Classic · Simplex history",
+          "url": "https://media.mercedes-benz.com/en/article/f45b5b14-9f38-4c8a-abda-c8b4abe75a1e"
+        },
+        {
+          "scope": "1902 40 PS version and its technical description.",
+          "title": "Mercedes-Benz Classic · Le Mans history",
+          "url": "https://media.mercedes-benz.com/en/article/29004d7c-53c6-4531-89b1-4bf163ec3b8e"
+        }
+      ],
+      "specifications": {
+        "Rated power": "40 PS"
+      },
+      "trim": "40 PS",
+      "verifiedOn": "2026-11-30",
+      "year": 1902,
+      "yearBasis": "Introduction year"
+    },
+    {
+      "announced": false,
+      "body": "Open touring car",
+      "engine": "177 cu in (2.9 L) L-head inline-four",
+      "equipment": {},
+      "fuel": "PETROL",
+      "gearbox": "Two-speed manual",
+      "generation": "Early Model T",
+      "id": "archive/us/ford/model-t-touring-1909",
+      "make": "Ford",
+      "market": "US",
+      "model": "Model T",
+      "note": "Early examples differed in cooling and reverse controls. The Henry Ford specimen has lever-operated reverse.",
+      "photo": {
+        "asset": "photos/ford-model-t.webp",
+        "credit": "Coolalabright · resized · Toyota Automobile Museum vehicle",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://commons.wikimedia.org/wiki/File:1909_Ford_Model_T_Touring.jpg"
+      },
+      "soldFrom": 1909,
+      "sources": [
+        {
+          "scope": "1909 U.S. touring configuration, engine, transmission and museum specimen.",
+          "title": "The Henry Ford · 1909 Touring Car",
+          "url": "https://www.thehenryford.org/collections/explore/artifact/140288"
+        }
+      ],
+      "specifications": {
+        "Museum engine rating": "22 hp at 1,600 rpm",
+        "Wheelbase": "100 in"
+      },
+      "trim": "Touring Car",
+      "verifiedOn": "2026-11-30",
+      "year": 1909,
+      "yearBasis": "Production-year reference"
+    },
+    {
+      "announced": false,
+      "body": "Four-door saloon",
+      "engine": "1,628 cc inline-four petrol",
+      "equipment": {},
+      "fuel": "PETROL",
+      "gearbox": "Three-speed manual",
+      "generation": "Type 7",
+      "id": "archive/fr/citroen/traction-7c-1935",
+      "make": "Citroën",
+      "market": "FR",
+      "model": "Traction Avant",
+      "note": "This record covers the 1935 saloon specification. Running changes during 1935 are documented in the club archive.",
+      "photo": {
+        "asset": "photos/citroen-traction.webp",
+        "credit": "Niels de Wit · resized",
+        "licence": "CC BY 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "url": "https://commons.wikimedia.org/wiki/File:1935_Citro%C3%ABn_Traction_Avant_7C_%289861058924%29.jpg"
+      },
+      "soldFrom": 1935,
+      "sources": [
+        {
+          "scope": "French launch, traction layout and factory history.",
+          "title": "Citroën Heritage · Traction Avant",
+          "url": "https://www.media.stellantis.com/fr-fr/citroen/press/citroen-celebre-les-90-ans-de-la-traction-avant-modele-emblematique-aux-100-brevets"
+        },
+        {
+          "scope": "French 7C availability in 1935 and changes within that year.",
+          "title": "La Traction Universelle · Types 7 and 11",
+          "url": "https://www.la-traction-universelle.org/la-traction-evolution-7-et-11-1934-1941-2/"
+        },
+        {
+          "scope": "Engine and transmission for the 7C configuration.",
+          "title": "Citroënët · Technical specifications",
+          "url": "https://www.citroenet.org.uk/passenger-cars/ac/traction/technical.html"
+        }
+      ],
+      "specifications": {
+        "Drive": "Front-wheel drive"
+      },
+      "trim": "7C Berline",
+      "verifiedOn": "2026-11-30",
+      "year": 1935,
+      "yearBasis": "Production-year reference"
+    },
+    {
+      "announced": false,
+      "body": "Two-door saloon",
+      "engine": "848 cc transverse inline-four petrol",
+      "equipment": {},
+      "fuel": "PETROL",
+      "generation": "Mk I",
+      "id": "archive/gb/morris/mini-minor-1959",
+      "make": "Morris",
+      "market": "GB",
+      "model": "Mini-Minor",
+      "note": "1959 is the UK launch year. The closing date for this exact UK retail specification has not been verified.",
+      "soldFrom": 1959,
+      "sources": [
+        {
+          "scope": "Launch, original body layout, 848 cc engine and production dates.",
+          "title": "BMW Group Classic · Morris Mini-Minor",
+          "url": "https://www.bmwgroup-classic.com/en/models/mini-classics/product-description-page.ad-788-1.morris-mini-minor.html"
+        }
+      ],
+      "specifications": {
+        "Drive": "Front-wheel drive"
+      },
+      "trim": "848 cc saloon",
+      "verifiedOn": "2026-11-30",
+      "year": 1959,
+      "yearBasis": "Launch year"
+    },
+    {
+      "announced": false,
+      "body": "Two-door saloon",
+      "engine": "1,077 cc Toyota K inline-four petrol",
+      "equipment": {},
+      "fuel": "PETROL",
+      "gearbox": "Four-speed manual",
+      "generation": "E10",
+      "id": "archive/jp/toyota/corolla-ke10-1966",
+      "make": "Toyota",
+      "market": "JP",
+      "model": "Corolla",
+      "photo": {
+        "asset": "photos/toyota-corolla.webp",
+        "credit": "Coolalabright · resized",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://commons.wikimedia.org/wiki/File:1966_Toyota_Corolla_%28KE10%29_2-Door_Sedan.jpg"
+      },
+      "soldFrom": 1966,
+      "sources": [
+        {
+          "scope": "Japanese launch, KE10 two-door saloon and engine specification.",
+          "title": "Toyota 75 Years · First Corolla",
+          "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60003154/"
+        },
+        {
+          "scope": "Original floor-shift four-speed gearbox.",
+          "title": "Toyota 75 Years · Corolla development",
+          "url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/entering_the_automotive_business/chapter1/section3/item1.html"
+        }
+      ],
+      "specifications": {
+        "Launch seating": "Five"
+      },
+      "trim": "KE10 1100 two-door",
+      "verifiedOn": "2026-11-30",
+      "year": 1966,
+      "yearBasis": "Launch year"
+    },
+    {
+      "announced": false,
+      "body": "Two-door roadster",
+      "engine": "1.6 L DOHC inline-four petrol",
+      "equipment": {},
+      "fuel": "PETROL",
+      "gearbox": "Five-speed manual",
+      "generation": "NA",
+      "id": "archive/jp/mazda/eunos-roadster-na-1989",
+      "make": "Mazda",
+      "market": "JP",
+      "model": "Eunos Roadster",
+      "photo": {
+        "asset": "photos/mazda-eunos.webp",
+        "credit": "TTTNIS · resized",
+        "licence": "CC0 1.0",
+        "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "url": "https://commons.wikimedia.org/wiki/File:1989_Eunos_Roadster.jpg"
+      },
+      "soldFrom": 1989,
+      "sources": [
+        {
+          "scope": "First-generation Japanese roadster, launch year and engine.",
+          "title": "Mazda 100th anniversary · Eunos Roadster",
+          "url": "https://www2.mazda.com/en/100th/cars/detail_013_eunosrs.html"
+        },
+        {
+          "scope": "Original Roadster manual transmission and launch chronology.",
+          "title": "Mazda · MX-5 chronology",
+          "url": "https://www2.mazda.com/en/stories/craftmanship/mx-5/chronology/index.html"
+        }
+      ],
+      "specifications": {
+        "Drive": "Rear-wheel drive"
+      },
+      "trim": "1.6 NA6CE manual",
+      "verifiedOn": "2026-11-30",
+      "year": 1989,
+      "yearBasis": "Launch year"
+    },
+    {
+      "announced": false,
+      "body": "Three-door hatchback",
+      "engine": "ABF · 1,984 cc DOHC 16-valve inline-four petrol",
+      "equipment": {
+        "ABS": "STANDARD",
+        "ALLOY": "STANDARD",
+        "ELEC_WINDOWS": "STANDARD",
+        "PASS_HEIGHT": "STANDARD",
+        "REAR_WINDOWS": "ABSENT",
+        "SUNROOF": "OPTION",
+        "TRACTION": "STANDARD",
+        "TRIP": "STANDARD"
+      },
+      "fuel": "PETROL",
+      "gearbox": "Five-speed manual",
+      "generation": "Mk3 (1H)",
+      "id": "archive/gb/volkswagen/golf-mk3-gti-abf-3dr-1997",
+      "make": "Volkswagen",
+      "market": "GB",
+      "model": "Golf",
+      "note": "UK regular GTI 16V. Anniversary and Colour Concept packages had different equipment. Individual cars may differ.",
+      "photo": {
+        "asset": "photos/volkswagen-golf.webp",
+        "credit": "Julien Iwert · resized · Golf III GTI 16V example",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "url": "https://commons.wikimedia.org/wiki/File:Golf_III_GTI_16V.jpg"
+      },
+      "soldFrom": 1993,
+      "soldThrough": 1997,
+      "sources": [
+        {
+          "scope": "GTI 16V production years, output, displacement and torque.",
+          "title": "Volkswagen archive · Golf III GTI technical profile",
+          "url": "https://www.volkswagen-newsroom.com/en/vehicle-data-golf-3-gti-profile-19506"
+        },
+        {
+          "scope": "UK three-door version, 1993 launch, five-speed gearbox and equipment chronology.",
+          "title": "RAC · UK Golf Mk3 GTI history",
+          "url": "https://www.rac.co.uk/drive/car-reviews/volkswagen/golf/golf-gti-mk-3-1992-1997/"
+        },
+        {
+          "scope": "ABF engine code and 1,984 cc / 110 kW application. Market years follow VW and RAC.",
+          "title": "Eurorepar · Volkswagen engine application table",
+          "url": "https://www.eurorepar.com/HU-hu/download/5452/22ce773d4ab13516ca37648ab1a2f853.pdf"
+        }
+      ],
+      "specifications": {
+        "Documented safety equipment": "Driver airbag and engine immobiliser",
+        "Drive": "Front-wheel drive",
+        "Rated power": "110 kW (150 PS)"
+      },
+      "trim": "GTI 2.0 16V ABF three-door",
+      "verifiedOn": "2026-11-30",
+      "year": 1997,
+      "yearBasis": "UK catalogue year"
+    },
+    {
+      "announced": false,
+      "body": "Five-door hatchback",
+      "engine": "1.6 L GDi Atkinson-cycle petrol + electric motor",
+      "equipment": {
+        "AEB": "STANDARD",
+        "ALLOY": "STANDARD",
+        "ANDROID": "STANDARD",
+        "BLIND": "STANDARD",
+        "CARPLAY": "STANDARD",
+        "CLIMATE": "STANDARD",
+        "CLOTH": "ABSENT",
+        "CROSS": "STANDARD",
+        "CRUISE": "STANDARD",
+        "FATIGUE": "STANDARD",
+        "KEYLESS": "STANDARD",
+        "LEATHER": "STANDARD",
+        "MEMORY": "STANDARD",
+        "NAV": "STANDARD",
+        "POWER": "STANDARD",
+        "QI": "STANDARD",
+        "RAIN": "STANDARD",
+        "REAR": "STANDARD",
+        "REAR_HEAT": "STANDARD",
+        "REAR_SENSOR": "STANDARD",
+        "SEATS": "STANDARD",
+        "SENSORS": "STANDARD",
+        "SUNROOF": "OPTION",
+        "TOUCH": "STANDARD",
+        "VENT": "STANDARD",
+        "WHEEL": "STANDARD"
+      },
+      "fuel": "PLUG_IN",
+      "gearbox": "Six-speed dual-clutch automatic",
+      "generation": "AE facelift",
+      "id": "archive/gb/hyundai/ioniq-phev-premium-se-2022",
+      "make": "Hyundai",
+      "market": "GB",
+      "model": "Ioniq",
+      "note": "2022 identifies the UK registration-year example. Manufacturer model year and individual optional fitment may vary.",
+      "photo": {
+        "asset": "photos/hyundai-ioniq.webp",
+        "credit": "Vauxford · resized · 2020 UK example of the same trim",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "url": "https://commons.wikimedia.org/wiki/File:2020_Hyundai_Ioniq_Plug-in_Hybrid_Premium_SE_facelift_1.6.jpg"
+      },
+      "soldFrom": 2019,
+      "soldThrough": 2022,
+      "sources": [
+        {
+          "scope": "UK facelift Premium SE specification, added standard equipment and optional sunroof.",
+          "title": "Hyundai Motor UK · Facelift UK specification",
+          "url": "https://www.hyundai.news/uk/press-kit-archive/ioniq-2019/hyundai-motor-uk-announces-new-ioniq-pricing-and-specifications.html"
+        },
+        {
+          "scope": "UK first-generation Ioniq Plug-in Hybrid documentation through 2022.",
+          "title": "Hyundai Motor UK · Owners’ manuals",
+          "url": "https://www.hyundai.com/uk/en/owners/owning-a-hyundai/owners-manuals.html"
+        },
+        {
+          "scope": "Engine, electric motor and dual-clutch gearbox. The facelift announcement confirms the powertrain carried over.",
+          "title": "Hyundai Motor UK · Plug-in powertrain",
+          "url": "https://www.hyundai.news/uk/articles/press-releases/hyundai-announces-pricing-and-specification-for-ioniq-plug-in-hybrid.html"
+        }
+      ],
+      "specifications": {
+        "Battery capacity": "8.9 kWh",
+        "Electric motor rating": "61 PS",
+        "Infotainment": "10.25-inch navigation display",
+        "Petrol engine rating": "105 PS"
+      },
+      "trim": "Plug-in Hybrid Premium SE",
+      "verifiedOn": "2026-11-30",
+      "year": 2022,
+      "yearBasis": "UK registration-year example"
+    },
+    {
+      "announced": false,
+      "body": "Five-door SUV",
+      "engine": "Front electric motor",
+      "equipment": {},
+      "fuel": "ELECTRIC",
+      "generation": "First generation",
+      "id": "archive/gb/toyota/c-hr-plus-design-2026",
+      "make": "Toyota",
+      "market": "GB",
+      "model": "C-HR+",
+      "soldFrom": 2026,
+      "sources": [
+        {
+          "scope": "UK Design grade, body and electric powertrain.",
+          "title": "Toyota UK · C-HR+ model line-up",
+          "url": "https://media.toyota.co.uk/pricing-announced-and-model-line-up-confirmed-for-the-all-new-toyota-c-hr-electric-suv/"
+        },
+        {
+          "scope": "UK availability and grade specification in November 2026.",
+          "title": "Toyota UK · November 2026 grade list",
+          "url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/261103-Toyota-Media-Site-Price-List.pdf"
+        }
+      ],
+      "specifications": {
+        "Drive": "Front-wheel drive"
+      },
+      "trim": "Design · front-wheel drive",
+      "verifiedOn": "2026-11-30",
+      "year": 2026,
+      "yearBasis": "UK catalogue year"
+    },
+    {
+      "announced": true,
+      "body": "Four-door GT",
+      "engine": "Battery-electric drive",
+      "equipment": {},
+      "fuel": "ELECTRIC",
+      "generation": "Jaguar Electric Architecture",
+      "id": "archive/gb/jaguar/type-01-2027",
+      "make": "Jaguar",
+      "market": "GB",
+      "model": "Type 01",
+      "note": "JLR announced UK ordering for early 2027. Final retail grades, delivery dates and fitted equipment remain to be confirmed.",
+      "sources": [
+        {
+          "scope": "Announcement and expected 2027 production; UK order timing, body and battery.",
+          "title": "JLR · 7 October 2026 Type 01 unveiling",
+          "url": "https://media.jlr.com/news/2026/10/designed-engineered-and-manufactured-britain-jlr-unveils-new-jaguar-type-01"
+        }
+      ],
+      "specifications": {
+        "Announced battery": "118 kWh usable",
+        "Announced charging architecture": "850 V"
+      },
+      "trim": "Announced four-door GT",
+      "verifiedOn": "2026-11-30",
+      "year": 2027,
+      "yearBasis": "Expected production year"
+    }
+  ]
+}
