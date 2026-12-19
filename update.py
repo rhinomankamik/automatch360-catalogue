@@ -3,17 +3,27 @@
 import argparse
 import csv
 import hashlib
+import http.client
 import io
 import json
 import re
+import sys
+import time
+import urllib.error
 import urllib.request
 import zipfile
+import zlib
 from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 
 FEED = "https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip"
+FEED_CSV = "https://www.fueleconomy.gov/feg/epadata/vehicles.csv"
+ARCHIVE_LIMIT = 20_000_000
+CSV_LIMIT = 70_000_000
+RETRY_DELAYS = (2, 8)
+RETRYABLE_STATUS = {408, 429, 500, 502, 503, 504}
 SOURCE_TITLE = "Courtesy of FuelEconomy.gov, U.S. Department of Energy and U.S. Environmental Protection Agency"
 MAKES = {"Ford", "Honda", "Hyundai", "Mazda", "Toyota", "Volkswagen"}
 FIELDS = {
@@ -22,32 +32,94 @@ FIELDS = {
     "body": "Body style", "fuel": "Fuel", "engine": "Engine", "gearbox": "Gearbox",
     "announced": "Announcement status", "note": "Version note", "photo": "Photograph",
 }
-CSV_FIELDS = {"id", "make", "model", "baseModel", "year", "fuelType", "displ", "cylinders", "drive",
-              "trany", "comb08", "createdOn", "modifiedOn"}
+CSV_FIELDS = {
+    "id", "make", "model", "baseModel", "year", "fuelType", "displ", "cylinders", "drive",
+    "trany", "comb08", "combA08", "atvType", "evMotor", "tCharger", "sCharger", "VClass",
+    "createdOn", "modifiedOn",
+}
+
+
+def download_feed(url, limit):
+    request = urllib.request.Request(url, headers={"User-Agent": "AutoMatch360-Catalogue/1.0"})
+    for attempt in range(len(RETRY_DELAYS) + 1):
+        try:
+            with urllib.request.urlopen(request, timeout=45) as response:
+                if response.geturl() != url:
+                    raise ValueError("The approved feed redirected")
+                length = response.headers.get("Content-Length")
+                expected = int(length) if length is not None else None
+                if expected is not None and expected > limit:
+                    raise ValueError("The approved feed exceeded the download limit")
+                payload = response.read(limit + 1)
+                if len(payload) > limit:
+                    raise ValueError("The approved feed exceeded the download limit")
+                if expected is not None and len(payload) != expected:
+                    raise ConnectionError("The approved feed returned an incomplete download")
+                return payload
+        except (OSError, http.client.HTTPException) as error:
+            if isinstance(error, urllib.error.HTTPError):
+                error.close()
+                if error.code not in RETRYABLE_STATUS:
+                    raise
+            if attempt == len(RETRY_DELAYS):
+                raise
+            delay = RETRY_DELAYS[attempt]
+            print(f"{url}: {error}; retrying in {delay}s", file=sys.stderr)
+            time.sleep(delay)
+
+
+def parse_vehicle_csv(file):
+    with io.TextIOWrapper(file, encoding="utf-8-sig", newline="") as text:
+        reader = csv.DictReader(text, strict=True)
+        fields = reader.fieldnames or []
+        if len(fields) != len(set(fields)) or not CSV_FIELDS.issubset(fields):
+            raise ValueError("The source CSV schema changed")
+        selected = []
+        for row in reader:
+            if None in row or None in row.values():
+                raise ValueError(f"The source CSV has an incomplete vehicle row at line {reader.line_num}")
+            if row["make"] in MAKES and (year := int(row["year"])) >= 2026:
+                validate_vehicle_identity(row, year)
+                selected.append(row)
+    if not {row["make"] for row in selected}.issuperset(MAKES):
+        raise ValueError("The approved feed is missing expected coverage")
+    return selected
+
+
+def rows_from_archive(payload):
+    if len(payload) > ARCHIVE_LIMIT:
+        raise ValueError("Feed archive exceeded the download limit")
+    with zipfile.ZipFile(io.BytesIO(payload)) as archive:
+        member = archive.getinfo("vehicles.csv")
+        if member.file_size > CSV_LIMIT:
+            raise ValueError("Feed file exceeded the extraction limit")
+        try:
+            return parse_vehicle_csv(archive.open(member))
+        except (RuntimeError, zlib.error) as error:
+            # zipfile raises runtime errors for encryption and unsupported compression.
+            raise ValueError(f"The feed archive could not be extracted: {error}") from error
 
 
 def load_rows(path=None):
     if path:
-        payload = Path(path).read_bytes()
-    else:
-        request = urllib.request.Request(FEED, headers={"User-Agent": "AutoMatch360-Catalogue/1.0"})
-        with urllib.request.urlopen(request, timeout=45) as response:
-            if response.geturl() != FEED:
-                raise ValueError("The approved feed redirected")
-            payload = response.read(20_000_001)
-    if len(payload) > 20_000_000:
-        raise ValueError("Feed archive exceeded the download limit")
-    with zipfile.ZipFile(io.BytesIO(payload)) as archive:
-        if archive.getinfo("vehicles.csv").file_size > 70_000_000:
-            raise ValueError("Feed file exceeded the extraction limit")
-        with archive.open("vehicles.csv") as file:
-            reader = csv.DictReader(io.TextIOWrapper(file, encoding="utf-8-sig", newline=""))
-            if not CSV_FIELDS.issubset(reader.fieldnames or []):
-                raise ValueError("The source CSV schema changed")
-            selected = [row for row in reader if row["make"] in MAKES and int(row["year"]) >= 2026]
-    if not selected or not {row["make"] for row in selected}.issuperset(MAKES):
-        raise ValueError("The approved feed is missing expected coverage")
-    return selected
+        with Path(path).open("rb") as archive:
+            return rows_from_archive(archive.read(ARCHIVE_LIMIT + 1))
+
+    # Both links on the official bulk download page serve the same vehicle table.
+    sources = ((FEED, ARCHIVE_LIMIT, rows_from_archive), (FEED_CSV, CSV_LIMIT, None))
+    failures = []
+    for url, limit, parse_archive in sources:
+        try:
+            payload = download_feed(url, limit)
+            rows = parse_archive(payload) if parse_archive else parse_vehicle_csv(io.BytesIO(payload))
+        except (OSError, http.client.HTTPException, ValueError, csv.Error, zipfile.BadZipFile, KeyError) as error:
+            failures.append(f"{url}: {error}")
+            print(failures[-1], file=sys.stderr)
+        else:
+            print(f"Verified FuelEconomy.gov source: {url}")
+            return rows
+
+    raise RuntimeError("No verified FuelEconomy.gov download was available. " + " | ".join(failures))
 
 
 def epa_date(value):
@@ -58,14 +130,20 @@ def epa_date(value):
     return datetime.strptime(clean, "%a %b %d %H:%M:%S %Y").date().isoformat()
 
 
-def facts(row, today):
+def validate_vehicle_identity(row, year):
     row_id = row["id"]
-    if not row_id.isdigit():
+    if not re.fullmatch(r"[0-9]+", row_id):
         raise ValueError("Invalid FuelEconomy.gov ID")
-    name = row["baseModel"].strip() or row["model"].strip()
-    year = int(row["year"])
-    if not name or not row["model"].strip() or not 1984 <= year <= 2200:
+    if not row["model"].strip() or not 1984 <= year <= 2200:
         raise ValueError(f"Incomplete vehicle row {row_id}")
+
+
+def facts(row, today):
+    year = int(row["year"])
+    validate_vehicle_identity(row, year)
+    row_id = row["id"]
+    trim = row["model"].strip()
+    name = row["baseModel"].strip() or trim
     fuel_name = row["fuelType"].strip()
     electric = fuel_name.casefold() == "electricity"
     if electric:
@@ -102,7 +180,7 @@ def facts(row, today):
     if fuel == "PLUG_IN" and row.get("combA08", "").isdigit() and int(row["combA08"]) > 0:
         specifications["EPA combined electric-mode economy"] = f'{row["combA08"]} MPGe'
     return {
-        "make": row["make"], "model": name, "trim": row["model"].strip(),
+        "make": row["make"], "model": name, "trim": trim,
         "year": year, "market": "US", "announced": False,
         "engine": engine, "fuel": fuel, "gearbox": row["trany"].strip() or None,
         "equipment": {}, "specifications": specifications,
